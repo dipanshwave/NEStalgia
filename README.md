@@ -108,9 +108,6 @@ Emulators are legal. Distributing copyrighted games is not. NEStalgia ships with
 - Audio uses a script processor node, which browsers have deprecated but still support.
 - The cartridge, console, controller and TV artwork is original to this project.
 
-## Support and contact
-
-Made with love by Dipansh. Questions, bugs or ideas: <dipanshshahare557@gmail.com>. If you enjoy it, you can buy me a coffee using the button on the site.
 
 ## Credits
 
